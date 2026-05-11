@@ -1,0 +1,18 @@
+product,category,price,quantity,total_price
+Laptop,Electronics,258,90,23220
+Mouse,Electronics,12075,45,543375
+Keyboard,Electronics,11199,12,134388
+Monitor,Electronics,31905,55,1754775
+Chair,Furniture,36962,81,2993922
+Table,Furniture,45368,44,1996192
+Sofa,Furniture,32507,6,195042
+Notebook,Stationery,25594,18,460692
+Pen,Stationery,39518,41,1620238
+Printer,Electronics,9024,88,794112
+Bottle,Kitchen,33783,24,810792
+Microwave,Kitchen,40703,74,3012022
+Fan,Appliances,9739,98,954422
+AC,Appliances,7057,72,508104
+Phone,Electronics,18847,69,1300443
+
+ Total,,354539,817,17101739
